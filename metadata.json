@@ -1,0 +1,6 @@
+{
+  "name": "BütçeAI",
+  "description": "Yapay zeka destekli bütçe yönetimi, sesli/yazılı sohbet asistanı ve kameralı hareket/fiş algılama uygulaması.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
